@@ -102,7 +102,7 @@ ORG = {
     "logo": SITE + "/assets/logo.jpg",
     "image": SITE + "/assets/logo.jpg",
     "description": "AI-assisted monthly bookkeeping for owner-led agencies and service businesses with 2 to 15 people, and fixed-price tax returns for self-employed owners. A person reviews and signs off on every account. Based in San Diego, California, serving the United States.",
-    "email": "rogenie@computatio.io",
+    "email": "solutions@computatio.io",
     "address": {"@type": "PostalAddress", "streetAddress": "13223 Black Mountain Rd, Ste 1 #728", "addressLocality": "San Diego", "addressRegion": "CA", "postalCode": "92129", "addressCountry": "US"},
     "areaServed": {"@type": "Country", "name": "United States"},
     "founder": {"@type": "Person", "@id": SITE + "/about/rogenie/#person", "name": "Rogenie Cordero"},

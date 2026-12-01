@@ -224,7 +224,7 @@ PAGES = [
 <h2>Founder</h2>
 <p>Computatio was founded by <a href="/about/rogenie/">Rogenie Cordero</a>, who has 20 years of experience in bookkeeping, tax and finance. Computatio Inc. is 100% woman-owned.</p>
 <h2>Contact</h2>
-<p>Email rogenie@computatio.io or <a href="https://calendly.com/computatio" target="_blank" rel="noopener">book a free 20-minute call</a>.<br>Mailing address: Computatio Inc., 13223 Black Mountain Rd, Ste 1 #728, San Diego, CA 92129.</p>
+<p>Email solutions@computatio.io or <a href="https://calendly.com/computatio" target="_blank" rel="noopener">book a free 20-minute call</a>.<br>Mailing address: Computatio Inc., 13223 Black Mountain Rd, Ste 1 #728, San Diego, CA 92129.</p>
 </div></section>"""},
 
 # ---------------------------------------------------------------- Founder
@@ -388,13 +388,13 @@ PAGES = [
 <h2>Your choices</h2>
 <p>You can ask to see, correct or delete the personal information we hold about you, subject to what we&rsquo;re required to keep by law. You can unsubscribe from our newsletter from any email. Depending on your state, you may have additional privacy rights, and we will honor them.</p>
 <h2>California residents</h2>
-<p>We don&rsquo;t sell or share personal information, as those terms are defined in the California Consumer Privacy Act, and we don&rsquo;t use it for cross-context behavioral advertising. To ask what we hold about you, or to correct or delete it, email rogenie@computatio.io. We won&rsquo;t treat you differently for making a request. California&rsquo;s &ldquo;Shine the Light&rdquo; law lets you ask whether we disclosed personal information to third parties for their direct marketing; we don&rsquo;t.</p>
+<p>We don&rsquo;t sell or share personal information, as those terms are defined in the California Consumer Privacy Act, and we don&rsquo;t use it for cross-context behavioral advertising. To ask what we hold about you, or to correct or delete it, email solutions@computatio.io. We won&rsquo;t treat you differently for making a request. California&rsquo;s &ldquo;Shine the Light&rdquo; law lets you ask whether we disclosed personal information to third parties for their direct marketing; we don&rsquo;t.</p>
 <h2>Children</h2>
 <p>Our site and services are for adults running businesses. We don&rsquo;t knowingly collect information from children under 16.</p>
 <h2>Changes to this policy</h2>
 <p>If we change this policy, we&rsquo;ll post the new version here with a new effective date. If a change is significant, we&rsquo;ll also tell clients and subscribers by email.</p>
 <h2>Contact</h2>
-<p>Questions or requests: email rogenie@computatio.io.</p>
+<p>Questions or requests: email solutions@computatio.io.</p>
 
 </div></section>"""},
 
@@ -433,7 +433,7 @@ PAGES = [
 <h2>Governing law</h2>
 <p>These terms are governed by the laws of the State of California.</p>
 <h2>Contact</h2>
-<p>Email rogenie@computatio.io.</p>
+<p>Email solutions@computatio.io.</p>
 <p class="fine">We may update these terms. The version in effect when you buy a service applies to that service.</p>
 </div></section>"""},
 ]
