@@ -28,5 +28,15 @@
   "removed": 2,
   "live_verified": false,
   "note": "On schedule. Removed the 'Bank balance' vs 'In QuickBooks' banking-page labels (not on any Intuit help page opened) and IRS Pub 583 monthly-reconcile wording (only seen in a fetch summary, not verbatim); example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-01",
+  "at": "2026-12-01T04:41:11-08:00",
+  "result": "published",
+  "slug": "agency-cash-flow-slow-paying-clients",
+  "facts_checked": 8,
+  "removed": 3,
+  "live_verified": false,
+  "note": "On schedule. Removed QuickBooks Online default-terms list and menu path (only source was a 2018 community post), aging-bucket column names (not on Intuit page), and any market data on payment delays (no official source). Example uses made-up numbers."
  }
 ]

@@ -196,4 +196,66 @@ ANSWERS = [
   ("IRS Publication 583, Starting a Business and Keeping Records", "https://www.irs.gov/publications/p583"),
  ],
 },
+{
+ "slug": "agency-cash-flow-slow-paying-clients",
+ "published": "2026-12-01", "updated": "2026-12-01",
+ "question": "How do I manage cash flow when clients pay late?",
+ "title": "Managing Cash Flow When Clients Pay Late | Computatio",
+ "desc": "Keep a 13-week cash view of expected collections and bills, check who owes you weekly, and use terms, deposits and reminders so late payers can't stall payroll.",
+ "answer": "To manage cash flow when clients pay late, keep a rolling 13-week cash view that starts with today's bank balance, adds the invoices you realistically expect to collect each week and subtracts payroll, contractors and bills, then check it against your accounts receivable aging report every week. Then shorten the gap at the source: clear payment terms on every invoice, deposits or retainers before work starts, and automatic reminders so no overdue invoice goes unnoticed.",
+ "sections": [
+  ("Why does a profitable agency still run short of cash?",
+   "<p>Profit and cash are measured at different times. Your profit and loss report can show a good month because you sent the invoices, while the money won't reach your bank for 30 or 60 days. Meanwhile payroll, freelancers and software subscriptions go out on schedule.</p>"
+   "<p>So an agency that grows fast or lands a slow-paying client can be profitable on paper and short of cash in practice. If you aren't sure the profit is real in the first place, start with <a href=\"/answers/is-my-agency-profitable/\">how to know if your agency is actually profitable</a>.</p>"),
+  ("What is a 13-week cash view and how do I build one?",
+   "<p>A 13-week cash view is a simple week-by-week table covering about one quarter. Thirteen weeks is long enough to see a slow client's invoice land or not land, and short enough to estimate honestly. The Small Business Administration describes cash flow projections as one way to keep track of your capital, and lists available cash and accounts receivable among the things someone in the business must manage.</p>"
+   "<table><thead><tr><th>Row</th><th>What goes in it</th><th>Where it comes from</th></tr></thead><tbody>"
+   "<tr><td>Starting cash</td><td>Bank balance at the start of the week</td><td>Week 1: today's reconciled bank balance. Later weeks: last week's ending cash.</td></tr>"
+   "<tr><td>Cash in</td><td>Invoices you expect to collect that week, plus retainers and deposits</td><td>Open invoices, moved to the week each client usually pays, not the due date</td></tr>"
+   "<tr><td>Payroll and contractors</td><td>Salaries, payroll taxes, freelancer payments</td><td>Payroll schedule and contractor agreements</td></tr>"
+   "<tr><td>Other cash out</td><td>Rent, software, loan payments, estimated taxes, owner pay</td><td>Recurring bills and your calendar of due dates</td></tr>"
+   "<tr><td>Ending cash</td><td>Starting cash + cash in &minus; cash out</td><td>Calculated; becomes next week's starting cash</td></tr>"
+   "</tbody></table>"
+   "<p>The key habit: put each invoice in the week you actually expect the money, based on that client's history. A client who always pays 20 days late goes 20 days after the due date. The view only works if the starting balance is real, so reconcile first; see <a href=\"/answers/bank-balance-doesnt-match-quickbooks/\">why your bank balance doesn't match QuickBooks</a>.</p>"),
+  ("How do I see who owes me and how late they are?",
+   "<p>Run an accounts receivable aging report every week. In QuickBooks Online, Intuit says the A/R aging summary shows total outstanding balances and how long they're past due, and the detail version shows which customers have past due balances and how long each transaction is past due. You'll find both under Reports, Standard reports, in the &ldquo;Who owes you&rdquo; section.</p>"
+   "<p>Read it from the oldest column first. The oldest balances are the least likely to come in on their own and the most worth a phone call.</p>"),
+  ("What can I change so clients pay sooner?",
+   "<p>Most of the fix happens before the invoice is late. Pick the few changes that fit your clients and apply them to new work first.</p>"
+   "<ul><li><strong>State terms on every invoice.</strong> &ldquo;Net 30&rdquo; means payment is expected 30 days after the invoice. Put the due date in writing and match it to your contract.</li>"
+   "<li><strong>Take a deposit or retainer.</strong> Ask for part of a project fee before work starts, or bill ongoing work monthly in advance.</li>"
+   "<li><strong>Invoice on a schedule.</strong> QuickBooks Online lets you create recurring invoice templates, including scheduled ones that QuickBooks creates automatically, so monthly retainers go out on the same day every month.</li>"
+   "<li><strong>Turn on reminders.</strong> Intuit says QuickBooks Online can send automatic reminders up to 90 days before or after the due date, with second and third reminders if you need them. Reminders only go out for invoices you've already emailed from QuickBooks Online.</li>"
+   "<li><strong>Make paying easy.</strong> Include a payment link or clear bank details on every invoice.</li></ul>"),
+  ("Example: a 7-person marketing agency with one slow client",
+   "<p>These are made-up numbers to show how the cash view works, not a real client.</p>"
+   "<ul><li>The agency starts week 1 with $42,000 in the bank. Other clients pay about $10,000 a week. Payroll of $28,000 goes out in weeks 1 and 3, and contractors and software cost about $6,000 a week (made-up numbers).</li>"
+   "<li>Its largest client has a $30,000 invoice on net 60 terms, due in week 2. The aging report shows this client's past invoices were paid about two weeks late (made-up numbers).</li>"
+   "<li>With the invoice placed on its due date, week 3 ends at $28,000. Moved two weeks later, to week 4, where this client actually tends to pay, week 3 ends at &minus;$2,000 in a payroll week: $42,000 + $30,000 collected from other clients &minus; $56,000 payroll &minus; $18,000 contractors and software (made-up numbers).</li>"
+   "<li>The owner calls the client that week, asks for a partial payment of $15,000, and switches the client's next statement of work to monthly billing in advance (made-up numbers).</li></ul>"
+   "<p>Nothing about the agency's profit changed. What changed is that the owner saw the gap three weeks early instead of the night before payroll.</p>"),
+  ("What should I check every month?",
+   "<p>Once a month, after your accounts are reconciled, look at a few numbers side by side. Watch the trend, not just one month.</p>"
+   "<ul><li>Total past due on the A/R aging summary, and whether it grew.</li>"
+   "<li>Which clients appear in the oldest columns more than once.</li>"
+   "<li>The lowest ending cash week in your 13-week view, compared with one payroll.</li>"
+   "<li>Whether the view you made a month ago was close to what actually happened. If not, adjust when you expect each client to pay.</li></ul>"
+   "<p>If a slow payer is a large share of your revenue, or you're considering a line of credit to cover gaps, talk it through with a financial professional who can see your full situation.</p>"),
+ ],
+ "help": "<p>It's time to get help when you can't say on Monday how much cash you'll have in three weeks, when your books are too far behind to trust the aging report, or when chasing invoices eats hours you should spend on clients. A weekly cash view only works on top of books that are reconciled every month. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> keeps them that way, and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("What's the difference between profit and cash flow?", "Profit is income minus expenses for a period. Cash flow is the money that actually moved in and out of your bank, which can lag profit by weeks when clients pay late."),
+  ("How often should I update a 13-week cash view?", "Once a week works for most small agencies. Replace the oldest week with actual numbers and add a new week at the end."),
+  ("Can QuickBooks Online chase late invoices for me?", "It can send automatic reminders before or after the due date, according to Intuit, but only for invoices you emailed from QuickBooks Online. A phone call is still often what gets a large overdue invoice paid."),
+  ("Should I ask agency clients for a deposit?", "Many service businesses do, especially for project work. Whether it fits depends on your clients and contracts, so apply it to new work first."),
+  ("Which report shows who owes me money?", "The accounts receivable aging report. In QuickBooks Online it's under Reports, in the &ldquo;Who owes you&rdquo; section."),
+ ],
+ "sources": [
+  ("Intuit: Run an accounts receivable aging report in QuickBooks", "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounts-receivable-reports/run-accounts-receivable-aging-report/L4N7PC2hg_US_en_US"),
+  ("Intuit: Send invoice reminders automatically or manually in QuickBooks Online", "https://quickbooks.intuit.com/learn-support/en-us/help-article/invoicing/send-invoice-reminders-automatically-manually/L84cQjpxo_US_en_US"),
+  ("Intuit: Create recurring invoices and other transactions in QuickBooks Online", "https://quickbooks.intuit.com/learn-support/en-us/help-article/recurring-transactions/create-recurring-transactions-quickbooks-online/L3WoKX2R8_US_en_US"),
+  ("U.S. Small Business Administration: Manage your finances", "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances"),
+ ],
+},
 ]
