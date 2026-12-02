@@ -221,8 +221,17 @@ PAGES = [
 <li><b>Open about AI.</b> We tell you where AI is used and where a person checks the work. See <a href="/how-we-work/">how we work</a>.</li>
 <li><b>Free guides.</b> If you&rsquo;d rather do it yourself, our <a href="https://bookbytellc.com/ai-accounting/">AI for Accounting guides</a> show you how, step by step.</li>
 </ul>
-<h2>Founder</h2>
-<p>Computatio was founded by <a href="/about/rogenie/">Rogenie Cordero</a>, who has 20 years of experience in bookkeeping, tax and finance. Computatio Inc. is 100% woman-owned.</p>
+<h2>Meet the founder</h2>
+<div class="founder-card">
+<img src="/assets/img/rogenie-cordero.jpg" alt="Rogenie Cordero, founder of Computatio" width="120" height="120" loading="lazy">
+<div>
+<p class="fc-name"><a href="/about/rogenie/">Rogenie Cordero</a></p>
+<p class="fc-role">Founder, Computatio Inc. &middot; San Diego, California</p>
+<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance. Wharton Executive Education.</p>
+<p><a class="li-btn" href="https://www.linkedin.com/in/rogenie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>View Rogenie&rsquo;s profile on LinkedIn</a></p>
+</div>
+</div>
+<p>Computatio Inc. is 100% woman-owned.</p>
 <h2>Contact</h2>
 <p>Email solutions@computatio.io or <a href="https://calendly.com/computatio" target="_blank" rel="noopener">book a free 20-minute call</a>.<br>Mailing address: Computatio Inc., 13223 Black Mountain Rd, Ste 1 #728, San Diego, CA 92129.</p>
 </div></section>"""},
@@ -233,7 +242,7 @@ PAGES = [
  "title": "Rogenie Cordero, Founder of Computatio | Computatio",
  "desc": "Rogenie Cordero founded Computatio, a San Diego bookkeeping and tax service. 20 years in bookkeeping, tax and finance; dual degree with a computer science minor.",
  "extra_ld": [{"@context": "https://schema.org", "@type": "Person", "@id": "https://computatio.io/about/rogenie/#person",
-               "name": "Rogenie Cordero", "jobTitle": "Founder", "worksFor": {"@id": "https://computatio.io/#org"},
+               "name": "Rogenie Cordero", "jobTitle": "Founder", "image": "https://computatio.io/assets/img/rogenie-cordero.jpg", "worksFor": {"@id": "https://computatio.io/#org"},
                "url": "https://computatio.io/about/rogenie/", "sameAs": ["https://www.linkedin.com/in/rogenie"],
                "knowsAbout": ["Bookkeeping", "Small business tax preparation", "Financial reporting", "AI for bookkeeping"],
                "address": {"@type": "PostalAddress", "addressLocality": "San Diego", "addressRegion": "CA", "addressCountry": "US"}}],
@@ -241,6 +250,15 @@ PAGES = [
 <h1>Rogenie Cordero</h1>
 <p>Founder of Computatio. 20 years in bookkeeping, tax and finance.</p>""",
  "body": """<section><div class="wrap prose">
+<div class="founder-card">
+<img src="/assets/img/rogenie-cordero.jpg" alt="Rogenie Cordero, founder of Computatio" width="120" height="120" loading="lazy">
+<div>
+<p class="fc-name">Rogenie Cordero</p>
+<p class="fc-role">Founder, Computatio Inc. &middot; San Diego, California</p>
+<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance. Wharton Executive Education.</p>
+<p><a class="li-btn" href="https://www.linkedin.com/in/rogenie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>View Rogenie&rsquo;s profile on LinkedIn</a></p>
+</div>
+</div>
 <p>Rogenie Cordero founded Computatio to give small-business owners accurate, current books without hourly bills or late-night spreadsheet work.</p>
 <ul>
 <li>20 years of experience in bookkeeping, tax and finance</li>
