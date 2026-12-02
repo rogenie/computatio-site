@@ -227,7 +227,7 @@ PAGES = [
 <div>
 <p class="fc-name"><a href="/about/rogenie/">Rogenie Cordero</a></p>
 <p class="fc-role">Founder, Computatio Inc. &middot; San Diego, California</p>
-<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance. Wharton Executive Education.</p>
+<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance.</p>
 <p><a class="li-btn" href="https://www.linkedin.com/in/rogenie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>View Rogenie&rsquo;s profile on LinkedIn</a></p>
 </div>
 </div>
@@ -255,7 +255,7 @@ PAGES = [
 <div>
 <p class="fc-name">Rogenie Cordero</p>
 <p class="fc-role">Founder, Computatio Inc. &middot; San Diego, California</p>
-<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance. Wharton Executive Education.</p>
+<p>Founder of AI-driven companies in bookkeeping, e-commerce and social media, and of the RDVJ Foundation, a 501(c)(3) nonprofit building unconventional education systems online and in the Philippines. 20 years of experience in bookkeeping, tax and finance.</p>
 <p><a class="li-btn" href="https://www.linkedin.com/in/rogenie/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>View Rogenie&rsquo;s profile on LinkedIn</a></p>
 </div>
 </div>
