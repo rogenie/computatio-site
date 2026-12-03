@@ -258,4 +258,57 @@ ANSWERS = [
   ("U.S. Small Business Administration: Manage your finances", "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances"),
  ],
 },
+{
+ "slug": "when-to-stop-doing-your-own-books",
+ "published": "2026-12-03", "updated": "2026-12-03",
+ "question": "When should a small business owner stop doing their own books?",
+ "title": "When to Stop Doing Your Own Books | Computatio",
+ "desc": "Stop doing your own books when you're 2+ months behind, mixing business and personal spending, can't say if you're profitable, or the hours cost more than help.",
+ "answer": "Most small business owners should stop doing their own books when they fall two or more months behind, mix business and personal spending in the same accounts, or can't answer \"did we make money last month?\" from their own reports. A simple test: if the hours you spend on bookkeeping each month, multiplied by what an hour of your client work is worth, cost more than paying someone, it's time to hand it off.",
+ "sections": [
+  ("What are the clearest signs I've outgrown doing my own books?",
+   "<p>The signs are practical, not about the size of your business. If two or more of these are true, doing the books yourself is probably costing you more than it saves.</p>"
+   "<table><thead><tr><th>Sign</th><th>What it looks like</th><th>Why it matters</th></tr></thead><tbody>"
+   "<tr><td>You're 2+ months behind</td><td>Bank accounts haven't been reconciled since late summer</td><td>Each late month makes the next one harder to catch up</td></tr>"
+   "<tr><td>Personal and business money are mixed</td><td>Groceries on the business card, client payments into a personal account</td><td>You can't tell what's deductible without sorting every line</td></tr>"
+   "<tr><td>You can't answer the profit question</td><td>You check the bank balance instead of a profit and loss report</td><td>Decisions on hiring, pricing and owner pay become guesses</td></tr>"
+   "<tr><td>Tax time is a scramble</td><td>Your tax preparer asks for months of fixes every spring</td><td>You pay twice: once in your time, once in rushed fixes</td></tr>"
+   "<tr><td>The hours keep growing</td><td>Bookkeeping takes evenings or weekends every month</td><td>That time comes out of client work or rest</td></tr>"
+   "</tbody></table>"
+   "<p>If you're already several months behind, start with <a href=\"/answers/how-to-catch-up-on-bookkeeping/\">how to catch up on months of bookkeeping before taxes</a>.</p>"),
+  ("What do my books actually need to do?",
+   "<p>The IRS says everyone in business must keep records. It lists what good records help you do: monitor the progress of your business, prepare your financial statements, identify sources of your income, keep track of deductible expenses and your basis in property, prepare your tax returns, and support items reported on them. In IRS Publication 583, the IRS adds that your records must support the income, expenses and credits you report.</p>"
+   "<p>The U.S. Small Business Administration makes a similar point from the operating side. It says someone in the business should manage accounts receivable, accounts payable, available cash, bank reconciliation and payroll. If nobody is doing those things on a regular schedule, the books aren't doing their job, no matter who is supposed to be keeping them.</p>"),
+  ("How do I work out what my own bookkeeping time costs?",
+   "<p>Use three numbers: the hours you spend on the books in a typical month, including catching up and fixing mistakes; what an hour of your client work brings in; and what it would cost to hand the work off. Multiply the first two and compare the result with the third.</p>"
+   "<p>Be honest about the hours. Count the time spent searching for receipts, answering your tax preparer's questions and redoing months that didn't reconcile, not just the time spent typing in transactions. For a reference point on wages, the Bureau of Labor Statistics reports that the median pay for bookkeeping, accounting and auditing clerks was $24.36 per hour, or $50,670 per year, in May 2025. That is the wage of an employee, before payroll taxes and benefits, not the price of a bookkeeping service.</p>"),
+  ("Example: a 5-person web design studio",
+   "<p>These are made-up numbers to show the math, not a real client.</p>"
+   "<ul><li>The owner bills clients at $150 an hour and could fill more hours with client work (made-up numbers).</li>"
+   "<li>Bookkeeping takes about 6 hours a month, plus a 2-day catch-up before taxes each spring, about 16 more hours a year. That averages roughly 7.3 hours a month (made-up numbers).</li>"
+   "<li>7.3 hours &times; $150 = about $1,100 a month of client work the owner isn't doing (made-up numbers).</li>"
+   "<li>The books are 3 months behind, and the owner can't say whether the studio's largest client is profitable (made-up numbers).</li></ul>"
+   "<p>In this example, any reliable service that costs less than about $1,100 a month and keeps the books current pays for itself in client hours alone. The math changes if the owner couldn't actually fill those hours with paid work, which is why the hourly value should be what you'd really earn, not your rate card.</p>"),
+  ("What if I want to keep doing the books myself?",
+   "<p>That can work, especially for a single-owner business with simple finances. It works best with a fixed routine: one business bank account and one business card, transactions categorized every week, and every account reconciled to its statement every month. If the reconciliation won't balance, see <a href=\"/answers/bank-balance-doesnt-match-quickbooks/\">why your bank balance doesn't match QuickBooks</a>.</p>"
+   "<p>BookByte's guide on <a href=\"https://bookbytellc.com/bookkeeping/do-your-own-bookkeeping/\">how to do your own bookkeeping when you're self-employed</a> walks through the do-it-yourself method step by step. Set a check-in date: if you're behind again in three months, the routine isn't holding.</p>"),
+  ("What kind of help should I look for?",
+   "<p>The SBA suggests considering a bookkeeper or an online service, and says a bookkeeper can provide basic day-to-day functions at a lower cost. For most small agencies and service businesses, the work that matters is monthly: categorizing every transaction, reconciling every account to its statement, and a short set of reports you can read.</p>"
+   "<p>Ask any provider what happens each month, who reviews the work, how they handle transactions they can't identify, and what you get at the end. Tax questions specific to your situation, like entity choice or what you can deduct, are worth taking to a tax professional who can see your full picture.</p>"),
+ ],
+ "help": "<p>You've outgrown doing your own books when you're two or more months behind, can't say whether last month was profitable, or the hours cost more than the help would. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> keeps every account categorized and reconciled each month for $500 a month (up to 2 bank accounts and 2 credit cards), and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("Is there a revenue level where I should hire a bookkeeper?", "No official rule sets one. The better test is whether your books are current, separated from personal spending, and able to tell you if you're profitable."),
+  ("Do I legally have to have a bookkeeper?", "No. The IRS says everyone in business must keep records that support the income, expenses and credits on your return, but it doesn't say who has to keep them."),
+  ("How far behind is too far behind?", "Two or more months behind is a common warning sign, because each unreconciled month makes the next harder to check and errors carry forward."),
+  ("Can bookkeeping software replace a bookkeeper?", "Software can import and suggest categories for transactions, but someone still has to review them, reconcile each account and fix what doesn't match."),
+ ],
+ "sources": [
+  ("IRS: Why should I keep records?", "https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"),
+  ("IRS: Publication 583, Starting a Business and Keeping Records", "https://www.irs.gov/publications/p583"),
+  ("U.S. Bureau of Labor Statistics: Bookkeeping, Accounting, and Auditing Clerks", "https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm"),
+  ("U.S. Small Business Administration: Manage your finances", "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances"),
+ ],
+},
 ]

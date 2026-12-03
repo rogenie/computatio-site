@@ -38,5 +38,15 @@
   "removed": 3,
   "live_verified": false,
   "note": "On schedule. Removed QuickBooks Online default-terms list and menu path (only source was a 2018 community post), aging-bucket column names (not on Intuit page), and any market data on payment delays (no official source). Example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-03",
+  "at": "2026-12-03T04:40:46-08:00",
+  "result": "published",
+  "slug": "when-to-stop-doing-your-own-books",
+  "facts_checked": 9,
+  "removed": 3,
+  "live_verified": false,
+  "note": "On schedule. Removed Pub 583 claims on a separate business checking account, the checkbook as main source of entries and single- vs double-entry systems (only seen in a fetch summary, not verbatim); no market bookkeeping price range (no official source). Example uses made-up numbers."
  }
 ]
