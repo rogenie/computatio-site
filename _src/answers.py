@@ -311,4 +311,54 @@ ANSWERS = [
   ("U.S. Small Business Administration: Manage your finances", "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances"),
  ],
 },
+{
+ "slug": "bookkeeper-vs-software-vs-ai-bookkeeping",
+ "published": "2026-12-08", "updated": "2026-12-08",
+ "question": "Bookkeeper, software or AI bookkeeping: which is right for a small agency?",
+ "title": "Bookkeeper vs. Software vs. AI Bookkeeping | Computatio",
+ "desc": "Software alone fits an owner with time and simple books. AI speeds up categorizing. A bookkeeper or service fits when no one reviews and reconciles monthly.",
+ "answer": "For most small agencies, the right choice depends on who will review and reconcile the books every month: software alone (about $38 to $140 a month for QuickBooks Online, as of December 2026) works only if someone on your team does that work, and AI features speed up categorizing but don't replace the review. If nobody has the time or skill to reconcile each account to its statement every month, a bookkeeper or a monthly bookkeeping service is usually the better fit.",
+ "sections": [
+  ("How do the three options compare?",
+   "<p>The three options aren't really separate. Almost every bookkeeper works inside software, and most software now includes AI features. The real question is who does the monthly work and who checks it.</p>"
+   "<table><thead><tr><th>Option</th><th>What you pay</th><th>Your time each month</th><th>Who reviews the work</th></tr></thead><tbody>"
+   "<tr><td>Software alone (QuickBooks Online or Xero)</td><td>QuickBooks Online: $38 to $140 a month for Simple Start to Plus. Xero: $27 to $97 a month for Early to Established (regular prices, as of December 2026).</td><td>All of it: categorizing, reconciling, fixing errors</td><td>You</td></tr>"
+   "<tr><td>Software with AI features</td><td>Included in or added to the software subscription</td><td>Less time categorizing, same time reviewing and reconciling</td><td>You, checking what the AI suggested</td></tr>"
+   "<tr><td>In-house bookkeeper (employee)</td><td>Median pay of $24.36 an hour for bookkeeping clerks in May 2025 (BLS), plus payroll taxes and benefits, plus software</td><td>Managing and answering questions</td><td>The bookkeeper, then you</td></tr>"
+   "<tr><td>Outside bookkeeper or service</td><td>A monthly or hourly fee set by the provider, plus software</td><td>Answering questions and reading reports</td><td>The provider, then you</td></tr>"
+   "</tbody></table>"
+   "<p>Accuracy depends less on the option than on whether every account is reconciled to its bank or card statement every month. Any option that skips that step will drift.</p>"),
+  ("What does bookkeeping software cost on its own?",
+   "<p>As of December 2026, Intuit lists QuickBooks Online at regular prices of $38 a month for Simple Start (1 user), $85 for Essentials (3 users), $140 for Plus (5 users) and $340 for Advanced (25 users), and its pricing page has offered discounts for the first 3 months. Xero lists its US plans at $27 a month for Early, which is limited to 20 invoices and 5 bills, $59 for Growing and $97 for Established, and says it charges no per-user license fees.</p>"
+   "<p>For a 2- to 15-person agency, the subscription is the small part of the cost. The larger part is the hours someone spends keeping the books current each month.</p>"),
+  ("What can AI bookkeeping actually do?",
+   "<p>AI in bookkeeping mostly means faster sorting. Intuit says the AI in QuickBooks Online categorizes expenses, and Xero lists auto-reconcile for transactions on its Growing and Established plans (a $5-a-month add-on on Early, as of December 2026). The Bureau of Labor Statistics notes that software has already automated many tasks that bookkeeping clerks used to do.</p>"
+   "<p>What AI doesn't remove is responsibility. The IRS says taxpayers are ultimately responsible for all the information on their federal income tax return, no matter who or what prepared the numbers behind it. So someone still has to check that each category is right, that personal spending stays out of business expenses, and that the books match the bank. If you want to try a do-it-yourself setup first, BookByte's guide on <a href=\"https://bookbytellc.com/bookkeeping/do-your-own-bookkeeping/\">how to do your own bookkeeping when you're self-employed</a> walks through the method.</p>"),
+  ("When does hiring a bookkeeper make sense?",
+   "<p>A person makes sense when nobody on your team can reliably do the monthly review: reconciling each account, questioning odd transactions and catching mistakes before tax time. The IRS says good records help you monitor the progress of your business, prepare financial statements and support the items on your tax return. If your books aren't doing those things today, more software won't fix that on its own.</p>"
+   "<p>For most small agencies, a full-time employee is more than the work needs. An outside bookkeeper or a monthly service gives you the review without a salary. If you're unsure whether you've reached that point, see <a href=\"/answers/when-to-stop-doing-your-own-books/\">when to stop doing your own books</a>.</p>"),
+  ("Example: a 7-person marketing agency choosing an option",
+   "<p>These are made-up numbers to show the comparison, not a real client.</p>"
+   "<ul><li>The agency has 1 checking account and 2 credit cards, with about 150 transactions a month (made-up numbers).</li>"
+   "<li>The owner spends about 8 hours a month on the books in QuickBooks Online Essentials at $85 a month, and bills clients at $125 an hour (made-up numbers, except the Intuit list price).</li>"
+   "<li>Turning on AI categorization cuts categorizing time from 5 hours to 2, but reconciling and fixing errors still take 3 hours, so the owner now spends about 5 hours a month (made-up numbers).</li>"
+   "<li>5 hours &times; $125 = $625 a month of client work the owner isn't doing, before counting the months that fall behind (made-up numbers).</li></ul>"
+   "<p>In this example, AI saves real time, but the owner is still the reviewer. The agency should compare that $625 of owner time, plus the risk of falling behind, with what an outside bookkeeper would charge to do the review.</p>"),
+ ],
+ "help": "<p>You've outgrown software alone when nobody reconciles every account each month, the books fall behind, or you can't say whether last month was profitable. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> uses software and AI to do the sorting, and a person reviews and signs off on every account, for $500 a month (up to 2 bank accounts and 2 credit cards).</p>",
+ "service": "monthly",
+ "faq": [
+  ("Can AI do my bookkeeping without a person checking it?", "AI can suggest categories and matches, but the IRS holds taxpayers responsible for everything on their return, so a person should still review the books and reconcile each account."),
+  ("Is QuickBooks Online or Xero cheaper for a small agency?", "At regular prices as of December 2026, Xero's plans run $27 to $97 a month and QuickBooks Online's run $38 to $340 a month; the better fit depends on the features and users you need."),
+  ("How much does an in-house bookkeeper cost?", "The Bureau of Labor Statistics reports median pay of $50,670 a year for bookkeeping, accounting and auditing clerks in May 2025, before payroll taxes and benefits."),
+  ("Do I still need software if I hire a bookkeeper?", "Usually yes. Most bookkeepers work in QuickBooks Online or Xero, so you'll keep paying the subscription either way."),
+ ],
+ "sources": [
+  ("Intuit: QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"),
+  ("Xero: US pricing plans", "https://www.xero.com/us/pricing-plans/"),
+  ("U.S. Bureau of Labor Statistics: Bookkeeping, Accounting, and Auditing Clerks", "https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm"),
+  ("IRS: Tips for choosing a tax professional", "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"),
+  ("IRS: Why should I keep records?", "https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"),
+ ],
+},
 ]
