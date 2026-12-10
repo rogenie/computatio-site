@@ -361,4 +361,61 @@ ANSWERS = [
   ("IRS: Why should I keep records?", "https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"),
  ],
 },
+{
+ "slug": "year-end-bookkeeping-checklist",
+ "published": "2026-12-10", "updated": "2026-12-10",
+ "question": "What should a small business do to close its books at year-end?",
+ "title": "How to Close Your Books at Year-End | Computatio",
+ "desc": "Reconcile every account through December 31, review who owes you and whom you owe, collect W-9s for 1099s, record equipment and owner draws, then lock the year.",
+ "answer": "To close your books at year-end, reconcile every bank, credit card and loan account through its December 31 statement, review unpaid invoices and bills, and make sure every contractor you paid $2,000 or more in 2026 has a Form W-9 on file for the Form 1099-NEC due by February 1, 2027. Then record equipment purchases and owner draws correctly, review your profit and loss report and balance sheet, and lock the year so nothing changes after your tax preparer sees it.",
+ "sections": [
+  ("What's on a year-end bookkeeping checklist?",
+   "<p>Year-end close is the same monthly routine done for December, plus a few once-a-year checks. Work through the list in order, because each step depends on the one before it.</p>"
+   "<table><thead><tr><th>Step</th><th>What you do</th><th>When</th></tr></thead><tbody>"
+   "<tr><td>1. Reconcile every account</td><td>Match each bank, credit card and loan account to its statement through December 31.</td><td>As soon as December statements arrive</td></tr>"
+   "<tr><td>2. Review receivables</td><td>Check every unpaid client invoice. Follow up, or write off what you truly won't collect.</td><td>Late December</td></tr>"
+   "<tr><td>3. Review payables</td><td>Check unpaid bills and make sure each one is recorded once.</td><td>Late December</td></tr>"
+   "<tr><td>4. Contractor check</td><td>List contractors paid $2,000 or more in 2026 and collect any missing Forms W-9.</td><td>Before mid-January</td></tr>"
+   "<tr><td>5. Equipment and owner draws</td><td>Record equipment bought this year and move personal spending to owner draws.</td><td>Early January</td></tr>"
+   "<tr><td>6. Review and lock</td><td>Read the profit and loss report and balance sheet, then set a closing date.</td><td>Once steps 1 to 5 are done</td></tr>"
+   "</tbody></table>"),
+  ("How do I make sure the numbers are right?",
+   "<p>Reconciling is the step that proves the books match reality. For each account, compare the transactions in QuickBooks Online or Xero with the December statement until the difference is $0.00. If an account won't balance, see <a href=\"/answers/bank-balance-doesnt-match-quickbooks/\">why your bank balance doesn't match QuickBooks</a>. If several months were never reconciled, start with <a href=\"/answers/how-to-catch-up-on-bookkeeping/\">how to catch up on months of bookkeeping</a> before you close the year.</p>"
+   "<p>Then look at what's still open. Your accounts receivable report should list only invoices clients still owe, and your accounts payable report only bills you still owe. Old items on either list are often payments that were recorded twice or never matched to the invoice.</p>"),
+  ("What do I need for my contractors' 1099s?",
+   "<p>For payments made in 2026, the IRS instructions say to report nonemployee compensation of $2,000 or more on Form 1099-NEC. The IRS says you must send Form 1099-NEC to the contractor and file it with the IRS by January 31. When the due date falls on a weekend, it moves to the next business day, and January 31, 2027 is a Sunday, so the deadline for 2026 forms is Monday, February 1, 2027.</p>"
+   "<ul><li>Ask each contractor for a Form W-9, which the IRS says is used to request the payee's correct name and taxpayer identification number. The IRS suggests keeping W-9s for four years.</li>"
+   "<li>Payments to a corporation, including an LLC taxed as a C or S corporation, generally don't need a Form 1099-NEC. Payments to attorneys are an exception.</li>"
+   "<li>You can e-file Forms 1099 for free through the IRS Information Returns Intake System (IRIS). If you have 10 or more information returns, the IRS requires you to file them electronically.</li></ul>"
+   "<p>Collect W-9s in December, not the last week of January, when contractors are slow to reply.</p>"),
+  ("How do I handle equipment and owner draws?",
+   "<p>Equipment such as laptops and cameras may be expensed or recorded as an asset, depending on the cost and the rules you use. Under the IRS de minimis safe harbor, a business without audited or SEC-filed financial statements can deduct amounts up to $2,500 per invoice or item, if it had a policy for this in place at the beginning of the tax year and attaches an election statement to its tax return. Ask your tax preparer whether that election fits your business before you record large purchases.</p>"
+   "<p>Owner draws are not expenses. Anything personal paid from a business account should sit in an owner's draw or distribution account, not in office supplies or meals. This one fix often changes the profit number your tax return is built on.</p>"),
+  ("Example: a 4-person design studio closing 2026",
+   "<p>These are made-up numbers to show the process, not a real client.</p>"
+   "<ul><li>The studio has 1 checking account, 1 credit card and 1 equipment loan. All 3 are reconciled through December 31; the card had a $214 duplicate from the bank feed, which was deleted (made-up numbers).</li>"
+   "<li>Accounts receivable shows $18,400 open. $3,000 of that is a client payment that was recorded as a deposit but never matched to its invoice, so the real balance owed is $15,400 (made-up numbers).</li>"
+   "<li>The studio paid 3 contractors: $9,600, $2,450 and $1,200. The first two crossed $2,000, so the owner requests W-9s from both in December (made-up numbers).</li>"
+   "<li>A $1,900 laptop and a $640 monitor were bought in 2026, and $1,150 of personal purchases on the card are moved to owner draws (made-up numbers).</li></ul>"
+   "<p>After these fixes, the profit and loss report and balance sheet go to the tax preparer, and the owner locks December 31 so nothing shifts afterward.</p>"),
+  ("How do I lock the year when I'm done?",
+   "<p>In QuickBooks Online, an admin can set a closing date under Settings, Account and settings, Advanced, Accounting, and can add a closing date password. Intuit's help page says the Exceptions to Closing Date report shows changes made after you close your books, so you can see if anything was edited later.</p>"
+   "<p>Once the year is locked, export the profit and loss report and balance sheet for your tax preparer. Questions about what you can deduct or how much to pay are worth taking to a tax professional who knows your situation.</p>"),
+ ],
+ "help": "<p>If December statements arrive and several months still aren't reconciled, or you can't say which contractors crossed $2,000, the year-end close will take longer than it should. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> reconciles every account each month for $500 a month (up to 2 bank accounts and 2 credit cards), so year-end is one more month, and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("When is the 2026 Form 1099-NEC due?", "The IRS due date is January 31, which moves to Monday, February 1, 2027, because January 31, 2027 falls on a Sunday."),
+  ("Do I send a 1099-NEC to a contractor I paid $1,500 in 2026?", "Not for nonemployee compensation: the IRS instructions set the 2026 Form 1099-NEC threshold at $2,000 or more."),
+  ("Do I have to close my books in QuickBooks Online?", "No rule requires a closing date, but setting one, with a password, keeps last year's numbers from changing after you've given them to your tax preparer."),
+  ("Can I do year-end close in January?", "Yes. Reconciling needs the December 31 statements, which usually arrive in early January, but start contractor W-9s and receivables review in December."),
+ ],
+ "sources": [
+  ("IRS: Instructions for Forms 1099-MISC and 1099-NEC", "https://www.irs.gov/instructions/i1099mec"),
+  ("IRS: Forms and associated taxes for independent contractors", "https://www.irs.gov/businesses/small-businesses-self-employed/forms-and-associated-taxes-for-independent-contractors"),
+  ("IRS: E-file information returns with IRIS", "https://www.irs.gov/filing/e-file-information-returns-with-iris"),
+  ("IRS: Tangible property final regulations", "https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations"),
+  ("Intuit: Edit your closed books in QuickBooks", "https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-company-settings/edit-closed-books/L76xHuaZ5_US_en_US"),
+ ],
+},
 ]
