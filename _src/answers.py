@@ -418,4 +418,56 @@ ANSWERS = [
   ("Intuit: Edit your closed books in QuickBooks", "https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-company-settings/edit-closed-books/L76xHuaZ5_US_en_US"),
  ],
 },
+{
+ "slug": "how-much-does-a-bookkeeper-cost",
+ "published": "2026-12-15", "updated": "2026-12-15",
+ "question": "How much does a bookkeeper cost for a small business?",
+ "title": "How Much Does a Bookkeeper Cost? | Computatio",
+ "desc": "An employed bookkeeper earned a median $24.36 an hour in May 2025 (BLS). Outside bookkeepers charge hourly or a flat monthly fee based on accounts and volume.",
+ "answer": "No official price list exists for bookkeeping services, but a useful benchmark is the median wage the U.S. Bureau of Labor Statistics reports for bookkeeping clerks: $24.36 an hour, or $50,670 a year, in May 2025, before payroll taxes and benefits. Outside bookkeepers usually charge by the hour or a flat monthly fee, and the price depends mostly on how many accounts and transactions you have and how far behind your books are.",
+ "sections": [
+  ("How do bookkeepers charge?",
+   "<p>There are four common ways to pay for bookkeeping, and most quotes fit one of them. Hourly billing suits small or irregular jobs. A flat monthly fee suits ongoing work, because you know the cost in advance.</p>"
+   "<table><thead><tr><th>Pricing model</th><th>How the price is set</th><th>Best for</th></tr></thead><tbody>"
+   "<tr><td>Hourly</td><td>Hours worked times an hourly rate</td><td>Small or one-off jobs, occasional help</td></tr>"
+   "<tr><td>Flat monthly fee</td><td>A set price for a defined scope, often based on number of accounts or monthly transactions</td><td>Ongoing monthly bookkeeping</td></tr>"
+   "<tr><td>One-time cleanup</td><td>A project price to catch up months that were never done</td><td>Books that are behind before monthly work starts</td></tr>"
+   "<tr><td>In-house employee</td><td>Wages plus payroll taxes and benefits; the BLS median was $50,670 a year in May 2025</td><td>Businesses with a full-time workload</td></tr>"
+   "</tbody></table>"
+   "<p>Software vendors price their own bookkeeping services in similar ways. Intuit says its Intuit Experts bookkeeping service is priced on your company's average expenses in QuickBooks, reassessed every three months, with a flat cleanup and setup fee in the first month.</p>"),
+  ("What makes a bookkeeper cost more or less?",
+   "<p>Price follows the amount of work. The main drivers are how many bank, credit card and loan accounts must be reconciled each month, how many transactions run through them, and how far behind the books are when the work starts.</p>"
+   "<ul><li><strong>Accounts:</strong> each account adds a monthly reconciliation.</li>"
+   "<li><strong>Transactions:</strong> more transactions mean more categorizing and more questions.</li>"
+   "<li><strong>Catch-up work:</strong> months that were never reconciled are usually quoted separately as cleanup. See <a href=\"/answers/how-to-catch-up-on-bookkeeping/\">how to catch up on months of bookkeeping</a>.</li>"
+   "<li><strong>Extras:</strong> payroll, sending invoices, paying bills and filing 1099s are often outside the base price. Intuit, for example, lists invoicing, bill pay, payroll and filing 1099s as not included in its bookkeeping service.</li></ul>"),
+  ("What does it cost to hire a bookkeeper as an employee?",
+   "<p>The Bureau of Labor Statistics reports a median annual wage of $50,670 for bookkeeping, accounting and auditing clerks in May 2025. The lowest 10 percent earned less than $36,000 and the highest 10 percent earned more than $74,550. In professional, scientific and technical services, which includes agencies and consultancies, the median was $51,880.</p>"
+   "<p>Those are wages only. An employee also costs payroll taxes, benefits and management time, and the BLS says most of these clerks work full time. For a business with 2 to 15 people, the bookkeeping is often a few days of work a month, which is why many hire an outside bookkeeper or service instead.</p>"),
+  ("Do I still pay for software on top of the bookkeeper?",
+   "<p>Usually yes. Most bookkeepers work in your QuickBooks Online or Xero file, and the subscription is billed to you. As of December 2026, Intuit lists QuickBooks Online at regular prices from $38 a month (Simple Start) to $340 a month (Advanced), and Xero lists its US plans from $27 to $97 a month.</p>"
+   "<p>Ask whether a quote includes the software. If you're still deciding between software alone and paying for help, see <a href=\"/answers/bookkeeper-vs-software-vs-ai-bookkeeping/\">bookkeeper, software or AI bookkeeping</a>.</p>"),
+  ("Example: a 6-person consulting firm comparing quotes",
+   "<p>These are made-up numbers to show how to compare quotes, not a real client or real market prices.</p>"
+   "<ul><li>The firm has 2 bank accounts and 1 credit card, with about 180 transactions a month, and the books are 3 months behind (made-up numbers).</li>"
+   "<li>Quote A is hourly: about 6 hours a month at $60 an hour = $360 a month, with catch-up billed at the same rate, estimated at 20 hours = $1,200 (made-up numbers).</li>"
+   "<li>Quote B is a flat $450 a month for up to 3 accounts, plus a one-time $900 cleanup (made-up numbers).</li>"
+   "<li>Over 12 months, Quote A is about $5,520 and Quote B is $6,300, but Quote A rises if the hours run long (made-up numbers).</li></ul>"
+   "<p>The cheaper quote on paper isn't always cheaper. Compare what each one includes: monthly reconciliation of every account, a close date, reports, and who reviews the work.</p>"),
+ ],
+ "help": "<p>If your books are behind, you can't tell whether last month was profitable, or bookkeeping keeps eating your evenings, paying for help usually costs less than your own time. As one example of flat monthly pricing, <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> is $500 a month for up to 2 bank accounts and 2 credit cards, and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("Is it cheaper to pay a bookkeeper hourly or monthly?", "It depends on how steady the work is: hourly can cost less for light, irregular work, while a flat monthly fee gives you a fixed cost and no surprise bills."),
+  ("How much does a full-time bookkeeper earn?", "The Bureau of Labor Statistics reports a median of $50,670 a year, or $24.36 an hour, for bookkeeping, accounting and auditing clerks in May 2025."),
+  ("Does catching up on old months cost extra?", "Usually yes. Months that were never reconciled are commonly quoted as a separate one-time cleanup before monthly work starts."),
+  ("Is the software included in a bookkeeper's price?", "Often not. Ask, because QuickBooks Online and Xero subscriptions are usually billed to the business."),
+ ],
+ "sources": [
+  ("U.S. Bureau of Labor Statistics: Bookkeeping, Accounting, and Auditing Clerks", "https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm"),
+  ("Intuit: Learn about the Intuit Experts bookkeeping service", "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US"),
+  ("Intuit: QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"),
+  ("Xero: US pricing plans", "https://www.xero.com/us/pricing-plans/"),
+ ],
+},
 ]

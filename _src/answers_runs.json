@@ -68,5 +68,15 @@
   "removed": 1,
   "live_verified": false,
   "note": "On schedule. 1099-NEC due date given as Feb 1, 2027 (Jan 31, 2027 is a Sunday; IRS next-business-day rule). Removed the Jan 15, 2027 estimated-tax line to keep sources at 5. Payroll year-end forms left out (not in angle). Example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T04:50:00-08:00",
+  "result": "published",
+  "slug": "how-much-does-a-bookkeeper-cost",
+  "facts_checked": 13,
+  "removed": 1,
+  "live_verified": false,
+  "note": "On schedule. No market price range for bookkeeping services (no official source); Intuit Experts dollar prices not on the help page opened, so only its pricing method is described. Example uses made-up numbers."
  }
 ]
