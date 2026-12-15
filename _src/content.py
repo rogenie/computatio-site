@@ -199,8 +199,8 @@ PAGES = [
 
 # ---------------------------------------------------------------- About
 {"path": "/about/", "crumb": "About", "updated": "2026-11-17", "show_updated": True,
- "title": "About Computatio: AI-Assisted Bookkeeping, Reviewed by a Person | Computatio",
- "desc": "Computatio is a San Diego bookkeeping and tax service for owner-led businesses and self-employed owners. AI does the sorting; a person reviews and signs off on every account.",
+ "title": "About Computatio | AI Bookkeeping Reviewed by a Person",
+ "desc": "Computatio is a San Diego bookkeeping and tax service for agencies and self-employed owners. Fixed prices, and a person reviews and signs off on every account.",
  "hero": """<p class="eyebrow">About</p>
 <h1>Bookkeeping that&rsquo;s fast because of AI, <span>and right because a person checks it.</span></h1>
 <p>Computatio Inc. is a bookkeeping and tax service based in San Diego, California, serving clients across the United States.</p>""",
