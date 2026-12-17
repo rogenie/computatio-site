@@ -78,5 +78,15 @@
   "removed": 1,
   "live_verified": false,
   "note": "On schedule. No market price range for bookkeeping services (no official source); Intuit Experts dollar prices not on the help page opened, so only its pricing method is described. Example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T04:50:00-08:00",
+  "result": "published",
+  "slug": "what-should-monthly-bookkeeping-include",
+  "facts_checked": 7,
+  "removed": 1,
+  "live_verified": false,
+  "note": "On schedule. Dropped SBA 'manage your finances' duties (search returned only a legacy.sba.gov copy). No market prices or industry close-date norms (no official source). Example uses made-up numbers."
  }
 ]

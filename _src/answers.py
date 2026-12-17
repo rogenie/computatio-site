@@ -470,4 +470,63 @@ ANSWERS = [
   ("Xero: US pricing plans", "https://www.xero.com/us/pricing-plans/"),
  ],
 },
+{
+ "slug": "what-should-monthly-bookkeeping-include",
+ "published": "2026-12-17", "updated": "2026-12-17",
+ "question": "What should a monthly bookkeeping service include?",
+ "title": "What Monthly Bookkeeping Should Include | Computatio",
+ "desc": "Every transaction categorized, every account reconciled to its statement each month, a set close date, a profit and loss report and balance sheet, and a review.",
+ "answer": "A monthly bookkeeping service should, at a minimum, categorize every transaction and reconcile every bank and credit card account to its statement once a month, by a set date. It should also send you a profit and loss report and a balance sheet each month and tell you who reviewed the work; cleanup of past months, payroll, bill pay and tax returns are usually extra, so check the scope in writing.",
+ "sections": [
+  ("What should I get every month?",
+   "<p>The core of monthly bookkeeping is the same everywhere: sort every transaction and prove the books match the bank. Intuit describes its own monthly service the same way: each month, the bookkeeper categorizes your transactions and reconciles your accounts. Anything less than that isn't really bookkeeping.</p>"
+   "<table><thead><tr><th>Deliverable</th><th>What it means</th><th>How to check it</th></tr></thead><tbody>"
+   "<tr><td>Categorization</td><td>Every transaction has an income or expense category</td><td>Nothing left in uncategorized or a catch-all account</td></tr>"
+   "<tr><td>Reconciliation</td><td>Every bank, credit card and loan account matches its statement</td><td>Ask for the reconciliation report; the difference should be $0.00</td></tr>"
+   "<tr><td>Close date</td><td>The month is finished by an agreed day</td><td>A date in writing, such as the 15th of the next month</td></tr>"
+   "<tr><td>Reports</td><td>Profit and loss report and balance sheet</td><td>Sent to you each month, not only on request</td></tr>"
+   "<tr><td>Questions list</td><td>Transactions the bookkeeper couldn't identify</td><td>A short list you answer, instead of guesses</td></tr>"
+   "<tr><td>Review</td><td>A person checks the work before it's final</td><td>You know who reviewed it</td></tr>"
+   "</tbody></table>"),
+  ("Why does the close date matter?",
+   "<p>A close date turns bookkeeping from \"whenever\" into a routine. If the books for November are done by mid-December, you can make decisions on numbers that are a few weeks old, not a few months old.</p>"
+   "<p>Ask whether the bookkeeper locks finished months. In QuickBooks Online, an admin can set a closing date and a password so earlier months can't be changed by accident. That matters most at year-end; see the <a href=\"/answers/year-end-bookkeeping-checklist/\">year-end bookkeeping checklist</a>.</p>"),
+  ("Which reports should I expect, and should someone walk me through them?",
+   "<p>The two reports to expect every month are the profit and loss report, which shows whether you made money, and the balance sheet, which shows what you own and owe. The IRS says good records help you monitor the progress of your business and prepare your financial statements, and these two reports are where that happens.</p>"
+   "<p>A short review call, monthly or quarterly, is worth asking about. Intuit says its bookkeepers are available to meet with you to go over updated reports. The point is that someone can explain a change you don't understand, not that you sit through a long meeting.</p>"),
+  ("What is usually not included?",
+   "<p>Many services keep the base price low by leaving out work that isn't bookkeeping. Read the scope before you sign, because these are the items that cause surprise bills.</p>"
+   "<ul><li><strong>Cleanup of past months:</strong> usually a separate one-time project. Intuit's cleanup takes about 30 days from the time it gets everything it needs from you. See <a href=\"/answers/how-to-catch-up-on-bookkeeping/\">how to catch up on months of bookkeeping</a>.</li>"
+   "<li><strong>Payroll:</strong> often a separate service or software add-on.</li>"
+   "<li><strong>Sending invoices and paying bills:</strong> Intuit lists both as not included in its bookkeeping service.</li>"
+   "<li><strong>Tax returns, sales tax filings and 1099s:</strong> Intuit also lists filing income or sales tax returns and creating 1099s as not included.</li>"
+   "<li><strong>Financial or tax advice:</strong> specific questions about your situation are worth taking to a tax professional.</li></ul>"),
+  ("Example: a 5-person design studio checking a proposal",
+   "<p>These are made-up numbers to show what to look for, not a real client.</p>"
+   "<ul><li>The studio has 2 bank accounts and 2 credit cards, about 140 transactions a month, and books 2 months behind (made-up numbers).</li>"
+   "<li>Proposal A says \"monthly bookkeeping\" for $400 a month with no close date, no mention of reconciliation, and reports \"on request\" (made-up numbers).</li>"
+   "<li>Proposal B lists categorization, reconciliation of all 4 accounts, a close by the 15th, a monthly profit and loss report and balance sheet, and a $700 cleanup for the 2 behind months (made-up numbers).</li></ul>"
+   "<p>Proposal A looks cheaper, but it doesn't promise the work that keeps books accurate. Before signing, the owner asks Proposal A's provider to put reconciliation and a close date in writing and compares again. For how pricing usually works, see <a href=\"/answers/how-much-does-a-bookkeeper-cost/\">how much a bookkeeper costs</a>.</p>"),
+  ("What are the red flags?",
+   "<p>Be careful with any service that won't say what it does each month. These signs usually mean the books won't hold up at tax time.</p>"
+   "<ul><li>No reconciliation, or \"the software does it automatically\" with no one checking.</li>"
+   "<li>No close date, so the books are always \"almost done.\"</li>"
+   "<li>Reports only when you ask, or none at all.</li>"
+   "<li>Unidentified transactions quietly put in a catch-all category instead of asked about.</li>"
+   "<li>No clear answer about who reviews the work.</li></ul>"),
+ ],
+ "help": "<p>If you're comparing services, look for the deliverables above in writing. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> categorizes and reconciles every account each month for $500 a month (up to 2 bank accounts and 2 credit cards), and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("Does monthly bookkeeping include tax filing?", "Usually not. Tax returns, sales tax filings and 1099s are commonly separate services; Intuit, for example, lists them as not included in its bookkeeping service."),
+  ("Should a bookkeeper reconcile my credit cards too?", "Yes. Every bank, credit card and loan account should be reconciled to its statement each month, or errors can hide in the accounts that aren't checked."),
+  ("How soon after month-end should my books be done?", "No official rule sets a date. What matters is that the service commits to a specific close date in writing and meets it."),
+  ("Is catching up on old months part of monthly bookkeeping?", "Usually not. Months that were never done are normally quoted as a one-time cleanup before monthly work starts."),
+ ],
+ "sources": [
+  ("Intuit: Learn about the Intuit Experts bookkeeping service", "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US"),
+  ("Intuit: Edit your closed books in QuickBooks", "https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-company-settings/edit-closed-books/L76xHuaZ5_US_en_US"),
+  ("IRS: Why should I keep records?", "https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"),
+ ],
+},
 ]
