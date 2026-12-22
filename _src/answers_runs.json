@@ -88,5 +88,15 @@
   "removed": 1,
   "live_verified": false,
   "note": "On schedule. Dropped SBA 'manage your finances' duties (search returned only a legacy.sba.gov copy). No market prices or industry close-date norms (no official source). Example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-22",
+  "at": "2026-12-22T04:50:00-08:00",
+  "result": "published",
+  "slug": "questions-to-ask-before-hiring-a-bookkeeper",
+  "facts_checked": 8,
+  "removed": 1,
+  "live_verified": false,
+  "note": "On schedule. Removed an FAQ on whether bookkeepers need a license (no official source opened). Example uses made-up numbers."
  }
 ]

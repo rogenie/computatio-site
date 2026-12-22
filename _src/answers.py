@@ -529,4 +529,56 @@ ANSWERS = [
   ("IRS: Why should I keep records?", "https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"),
  ],
 },
+{
+ "slug": "questions-to-ask-before-hiring-a-bookkeeper",
+ "published": "2026-12-22", "updated": "2026-12-22",
+ "question": "What should I ask before hiring a bookkeeper?",
+ "title": "Questions to Ask Before Hiring a Bookkeeper | Computatio",
+ "desc": "Ask which software they use, when each month closes, who reviews the work, how they access your accounts, what the price covers and what it leaves out.",
+ "answer": "Before hiring a bookkeeper, ask 10 questions that cover the software they work in, the date each month's books will be finished, who reviews the work, how they will get into your accounts, and exactly what the price includes and excludes. Get the answers in writing, because a clear scope and a named reviewer matter more than the lowest monthly fee.",
+ "sections": [
+  ("What are the 10 questions to ask?",
+   "<p>Use these in a first call or send them by email before you sign anything. A good bookkeeper answers each one plainly; vague answers are useful information too.</p>"
+   "<table><thead><tr><th>#</th><th>Question</th><th>A good answer sounds like</th></tr></thead><tbody>"
+   "<tr><td>1</td><td>Which software do you work in?</td><td>Names it, such as QuickBooks Online or Xero, and works in your file</td></tr>"
+   "<tr><td>2</td><td>What do you do every month?</td><td>Categorize every transaction and reconcile every account to its statement</td></tr>"
+   "<tr><td>3</td><td>When will each month be finished?</td><td>A specific close date, in writing</td></tr>"
+   "<tr><td>4</td><td>Who reviews the work?</td><td>A named person checks it before it's final</td></tr>"
+   "<tr><td>5</td><td>Which reports will I get?</td><td>A profit and loss report and balance sheet every month</td></tr>"
+   "<tr><td>6</td><td>How will you access my accounts?</td><td>Their own login or accountant invite, never your password</td></tr>"
+   "<tr><td>7</td><td>What does the price include?</td><td>A list of accounts, volume and deliverables covered</td></tr>"
+   "<tr><td>8</td><td>What costs extra?</td><td>Cleanup, payroll, bill pay or tax filings named up front</td></tr>"
+   "<tr><td>9</td><td>How do you handle transactions you can't identify?</td><td>A short questions list for you, not guesses</td></tr>"
+   "<tr><td>10</td><td>How and how often will we talk?</td><td>A clear channel, a response time and a regular check-in</td></tr>"
+   "</tbody></table>"),
+  ("How should a bookkeeper get into my accounts?",
+   "<p>A bookkeeper should never need your own username and password. In QuickBooks Online, you invite them from Settings, Manage users, then the Accountants tab. Intuit says accountant users get tools to review your books and make corrections, and inviting an accountant this way doesn't count toward your subscription's user limit.</p>"
+   "<p>The Federal Trade Commission recommends the principle of least privilege: each person should have access only to what they need for their job. It also suggests multi-factor authentication, and before you outsource, it says to look into the company's data security practices and put your security expectations in writing.</p>"),
+  ("Why does it matter who reviews the work?",
+   "<p>Software and staff both make mistakes, so a second look is what catches them. Ask who checks each month before it's marked finished, and what they check.</p>"
+   "<p>The stakes are yours. The IRS says taxpayers are ultimately responsible for all the information on their federal income tax return, no matter who prepares it, and your return is built from your books. The IRS also advises asking a preparer about fees and understanding their credentials before you hire them, and the same habits apply to a bookkeeper.</p>"),
+  ("How do I compare price and scope?",
+   "<p>Compare what you get, not just the monthly number. Two quotes at different prices often cover different work: one may reconcile every account each month, while another only categorizes transactions.</p>"
+   "<p>Line the quotes up against the same list of deliverables. See <a href=\"/answers/what-should-monthly-bookkeeping-include/\">what monthly bookkeeping should include</a> for that list and <a href=\"/answers/how-much-does-a-bookkeeper-cost/\">how much a bookkeeper costs</a> for how pricing usually works.</p>"),
+  ("Example: an 8-person architecture firm interviewing two bookkeepers",
+   "<p>These are made-up numbers to show how the questions help, not a real client.</p>"
+   "<ul><li>The firm has 2 bank accounts and 2 credit cards, and about 200 transactions a month (made-up numbers).</li>"
+   "<li>Bookkeeper A quotes $350 a month, asks for the owner's QuickBooks Online login, and says the books will be \"done as soon as possible\" (made-up numbers).</li>"
+   "<li>Bookkeeper B quotes $550 a month, asks to be invited as an accountant user, commits to closing each month by the 15th, and names who reviews the work (made-up numbers).</li>"
+   "<li>Asked question 8, Bookkeeper A says reconciliation is $15 per account per month extra, or $60 for 4 accounts, bringing the real price to $410 (made-up numbers).</li></ul>"
+   "<p>The gap is smaller than it first looked, and only Bookkeeper B answered the access, close date and review questions clearly. That is the kind of difference the 10 questions are meant to show.</p>"),
+ ],
+ "help": "<p>If you're hiring help because the books are behind or you can't tell whether you're profitable, ask these questions of anyone you talk to, including us. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> is $500 a month for up to 2 bank accounts and 2 credit cards, works in your QuickBooks Online or Xero file, and a person reviews and signs off on every account.</p>",
+ "service": "monthly",
+ "faq": [
+  ("Should I give my bookkeeper my QuickBooks password?", "No. Invite them as an accountant user so they have their own login, which you can remove when the work ends."),
+  ("Should I ask for a written agreement?", "Yes. Put the monthly deliverables, close date, price, exclusions and security expectations in writing, as the FTC suggests for any service provider handling your data."),
+  ("Is the cheapest bookkeeper the best value?", "Not always. Compare quotes on the same list of deliverables, because a lower price often covers less work."),
+ ],
+ "sources": [
+  ("Intuit: Invite accountant users", "https://quickbooks.intuit.com/learn-support/en-us/help-article/account-management/managing-accountant-users-quickbooks-online/L2AcdYvHw_US_en_US"),
+  ("Federal Trade Commission: Protecting Personal Information, A Guide for Business", "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business"),
+  ("IRS: Tips for choosing a tax professional", "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"),
+ ],
+},
 ]
