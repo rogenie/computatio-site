@@ -98,5 +98,15 @@
   "removed": 1,
   "live_verified": false,
   "note": "On schedule. Removed an FAQ on whether bookkeepers need a license (no official source opened). Example uses made-up numbers."
+ },
+ {
+  "date": "2026-12-24",
+  "at": "2026-12-24T04:50:00-08:00",
+  "result": "published",
+  "slug": "is-ai-bookkeeping-safe-and-accurate",
+  "facts_checked": 9,
+  "removed": 1,
+  "live_verified": false,
+  "note": "On schedule. No AI accuracy rates or error statistics (no official source; example says it is not a measured rate). Left out QuickBooks Online AI feature names marked BETA. Example uses made-up numbers."
  }
 ]

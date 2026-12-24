@@ -581,4 +581,58 @@ ANSWERS = [
   ("IRS: Tips for choosing a tax professional", "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"),
  ],
 },
+{
+ "slug": "is-ai-bookkeeping-safe-and-accurate",
+ "published": "2026-12-24", "updated": "2026-12-24",
+ "question": "Is AI bookkeeping safe and accurate?",
+ "title": "Is AI Bookkeeping Safe and Accurate? | Computatio",
+ "desc": "AI is reliable at suggesting categories and matches for repeat transactions, but a person must review, reconcile and catch errors. Ask about data security.",
+ "answer": "AI bookkeeping is generally accurate at suggesting categories and matches for routine, repeat transactions, but it still needs a person to review its suggestions, reconcile every account to its statement each month and fix what it gets wrong. It can be safe if the tool or service limits who can see your data, uses multi-factor sign-in and puts its security practices in writing, and either way the IRS holds you responsible for what ends up on your tax return.",
+ "sections": [
+  ("Where is AI reliable, and where does it fall short?",
+   "<p>AI is good at patterns. If the same vendor shows up every month with the same kind of charge, the software learns it quickly. It is weaker with anything new, unusual or that needs context only you have.</p>"
+   "<table><thead><tr><th>Task</th><th>How AI does</th><th>What a person still does</th></tr></thead><tbody>"
+   "<tr><td>Repeat transactions (software, rent, payroll provider)</td><td>Usually reliable once it has history</td><td>Spot-checks and confirms</td></tr>"
+   "<tr><td>Matching deposits to invoices</td><td>Good when amounts and names line up</td><td>Fixes partial payments and odd amounts</td></tr>"
+   "<tr><td>New vendors and one-off purchases</td><td>Often guesses or offers no suggestion</td><td>Chooses the right category</td></tr>"
+   "<tr><td>Business vs. personal spending</td><td>Can't know your intent</td><td>Moves personal items to owner draws</td></tr>"
+   "<tr><td>Reconciliation to statements</td><td>Can suggest matches</td><td>Confirms the books match each statement to $0.00</td></tr>"
+   "<tr><td>Judgment calls (equipment, loans, splits)</td><td>Not reliable on its own</td><td>Decides, or asks a tax professional</td></tr>"
+   "</tbody></table>"),
+  ("How does AI categorizing actually work in QuickBooks Online?",
+   "<p>Intuit says QuickBooks Online suggests a match or category for each bank transaction based on your history and the transaction details. Suggestions carry confidence signals, and you review a suggestion and select Post before it goes into your books. If there isn't enough information, no suggestion appears.</p>"
+   "<p>Intuit also says you can change a category if it's wrong and QuickBooks will learn for next time. That means early months need the most checking, and a wrong suggestion you accept can repeat. Xero lists automatic bank reconciliation on its Growing and Established plans, and as an add-on on Early. In both tools, the AI proposes and a person decides.</p>"),
+  ("Is my financial data safe with an AI bookkeeping tool or service?",
+   "<p>Safety depends more on how access is handled than on the AI itself. The Federal Trade Commission recommends the principle of least privilege, giving each person access only to what their job needs, and suggests multi-factor authentication. Before you outsource, the FTC says to check the provider's data security practices, put your expectations in a written contract and verify them.</p>"
+   "<ul><li>Who at the company, and which tools, can see my bank and accounting data?</li>"
+   "<li>Do you use your own login, or ask for mine? (The answer should be your own.)</li>"
+   "<li>Is multi-factor sign-in required?</li>"
+   "<li>Will you tell me about a security incident, and is that in the contract?</li></ul>"
+   "<p>For a fuller list, see <a href=\"/answers/questions-to-ask-before-hiring-a-bookkeeper/\">what to ask before hiring a bookkeeper</a>.</p>"),
+  ("Who is responsible if the AI gets it wrong?",
+   "<p>You are. The IRS says taxpayers are ultimately responsible for all the information on their federal income tax return, regardless of who prepares it. Your return is built from your books, so a miscategorized expense becomes a wrong number on the return, whether a person or software made the mistake.</p>"
+   "<p>That is why the review step matters. Reconciling each account every month catches duplicates and missing transactions that a categorizing tool won't flag. If your books don't reconcile, see <a href=\"/answers/bank-balance-doesnt-match-quickbooks/\">why your bank balance doesn't match QuickBooks</a>.</p>"),
+  ("Example: a 3-person web studio turning on AI categorization",
+   "<p>These are made-up numbers to show what review catches, not a real client or a measured accuracy rate.</p>"
+   "<ul><li>The studio has about 110 transactions a month across 1 bank account and 1 credit card (made-up numbers).</li>"
+   "<li>In month one, the software suggests categories for 90 of them; the owner corrects 12, including a $1,400 laptop suggested as office supplies and a $65 family dinner suggested as client meals (made-up numbers).</li>"
+   "<li>By month three, corrections drop to 4 a month, mostly new vendors (made-up numbers).</li>"
+   "<li>The card reconciliation is still off by $230 in month three: a refund the bank feed imported twice, which categorizing didn't catch (made-up numbers).</li></ul>"
+   "<p>The AI saved real time, but the two errors that mattered most, the personal dinner and the duplicate refund, were caught by a person reviewing and reconciling. For the full comparison of options, see <a href=\"/answers/bookkeeper-vs-software-vs-ai-bookkeeping/\">bookkeeper, software or AI bookkeeping</a>.</p>"),
+ ],
+ "help": "<p>If you've turned on AI categorizing but nobody reviews the suggestions or reconciles the accounts each month, the speed isn't buying you accurate books. <a href=\"/monthly-bookkeeping/\">Computatio's Monthly Books</a> uses AI to do the sorting, and a person reviews and signs off on every account, for $500 a month (up to 2 bank accounts and 2 credit cards).</p>",
+ "service": "monthly",
+ "faq": [
+  ("Can AI do my bookkeeping without any human review?", "Not reliably. Intuit's own process has you review and post each suggestion, and reconciling each account to its statement still needs a person."),
+  ("Does AI get better over time?", "Intuit says QuickBooks Online learns when you change a category, so suggestions usually improve as it builds history with your transactions."),
+  ("Should I give an AI tool my bank password?", "Connect banks through the accounting software's own bank connection, and don't share your personal login with any person or service."),
+  ("Is AI bookkeeping accurate enough for my taxes?", "Only after review. The IRS holds you responsible for your return, so the books it's built from should be reviewed and reconciled first."),
+ ],
+ "sources": [
+  ("Intuit: How AI suggestions help match and categorize bank transactions", "https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/ai-suggestions-help-match-categorize-bank/L8FHOh4AD_US_en_US"),
+  ("Xero: US pricing plans", "https://www.xero.com/us/pricing-plans/"),
+  ("Federal Trade Commission: Protecting Personal Information, A Guide for Business", "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business"),
+  ("IRS: Tips for choosing a tax professional", "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"),
+ ],
+},
 ]
